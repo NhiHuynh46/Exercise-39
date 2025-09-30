@@ -1,0 +1,29 @@
+#customers{
+    font-family:Arial, Helvetica, sans-serif;
+    width:100%;
+    border-collapse:collapse;
+    }
+#customers td, #customers th
+{
+    font-size:12pt;
+    border:1px solid #98bf21;
+    padding:3px 7px 2px 7px;
+}
+#customers th
+{
+    font-size:1.1em;
+    text-align:left;
+    padding-top:5px;
+    padding-bottom:4px;
+    background-color:#A7C942;
+    color:#ffffff;
+}
+ tbody tr:nth-child(2n)
+{
+Color:rgb(14, 80, 15);
+background-color:rgb(173, 231, 185)
+}
+ tbody tr:nth-child(2n+1)
+{
+background-color: rgb(185, 209, 161);
+}
